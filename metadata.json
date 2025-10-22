@@ -1,0 +1,5 @@
+{
+  "name": "Smart Music Video Director",
+  "description": "Your AI-powered creative partner for music videos. This tool deeply analyzes your song—from its musical key to lyrical themes—to craft a bespoke video script. It generates everything from scene-by-scene breakdowns to ready-to-use VEO prompts, ready for integration with video generation applications.",
+  "requestFramePermissions": []
+}
